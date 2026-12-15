@@ -1,0 +1,857 @@
+[
+{
+"unit": 1,
+"name": "Computer Networks",
+"section": "A",
+"start": 22,
+"end": 97,
+"topics": [
+{
+"id": "1.1",
+"title": "PROTOCOL STACK AND SWITCHING",
+"page": 22
+},
+{
+"id": "1.2",
+"title": "LINK LAYER",
+"page": 31
+},
+{
+"id": "1.3",
+"title": "NETWORK LAYER",
+"page": 46
+},
+{
+"id": "1.4",
+"title": "TRANSPORT LAYER",
+"page": 64
+},
+{
+"id": "1.5",
+"title": "APPLICATION LAYER",
+"page": 77
+},
+{
+"id": "1.6",
+"title": "DISTRIBUTED SYSTEMS AND CLUSTERS",
+"page": 89
+}
+]
+},
+{
+"unit": 2,
+"name": "Computer Architecture & Microprocessors",
+"section": "A",
+"start": 98,
+"end": 169,
+"topics": [
+{
+"id": "2.1",
+"title": "BASIC STRUCTURES",
+"page": 98
+},
+{
+"id": "2.3",
+"title": "PROCESSING UNIT: INSTRUCTION FORMATS AND",
+"page": 117
+},
+{
+"id": "2.4",
+"title": "ADDRESSING MODES",
+"page": 121
+},
+{
+"id": "2.5",
+"title": "INPUT\u2013OUTPUT ORGANISATION",
+"page": 126
+},
+{
+"id": "2.6",
+"title": "ARITHMETIC",
+"page": 133
+},
+{
+"id": "2.7",
+"title": "MEMORY SYSTEMS",
+"page": 140
+}
+]
+},
+{
+"unit": 3,
+"name": "Digital Design",
+"section": "A",
+"start": 170,
+"end": 220,
+"topics": [
+{
+"id": "3.1",
+"title": "DIGITAL AND ANALOG SYSTEMS; NUMBER SYSTEMS",
+"page": 170
+},
+{
+"id": "3.2",
+"title": "LOGIC ELEMENTS",
+"page": 178
+},
+{
+"id": "3.3",
+"title": "COMBINATIONAL LOGIC CIRCUITS",
+"page": 183
+},
+{
+"id": "3.4",
+"title": "SEQUENTIAL LOGIC",
+"page": 187
+},
+{
+"id": "3.5",
+"title": "ARITHMETIC CIRCUITS",
+"page": 191
+},
+{
+"id": "3.6",
+"title": "MSI LOGIC CIRCUITS",
+"page": 196
+},
+{
+"id": "3.7",
+"title": "COUNTERS AND REGISTERS",
+"page": 200
+},
+{
+"id": "3.8",
+"title": "IC LOGIC FAMILIES",
+"page": 206
+},
+{
+"id": "3.9",
+"title": "INTERFACING WITH ANALOG DEVICES",
+"page": 209
+},
+{
+"id": "3.10",
+"title": "MEMORY DEVICES",
+"page": 215
+}
+]
+},
+{
+"unit": 4,
+"name": "Basic Electrical & Electronics",
+"section": "A",
+"start": 221,
+"end": 276,
+"topics": [
+{
+"id": "4.1",
+"title": "CIRCUIT THEORY",
+"page": 221
+},
+{
+"id": "4.2",
+"title": "AC FUNDAMENTALS",
+"page": 227
+},
+{
+"id": "4.3",
+"title": "MAGNETIC CIRCUITS AND TRANSFORMERS",
+"page": 234
+},
+{
+"id": "4.4",
+"title": "TRANSIENTS AND FILTERS",
+"page": 240
+},
+{
+"id": "4.5",
+"title": "SEMICONDUCTORS AND DIODES",
+"page": 245
+},
+{
+"id": "4.6",
+"title": "BIPOLAR JUNCTION TRANSISTOR (BJT)",
+"page": 252
+},
+{
+"id": "4.7",
+"title": "FIELD-EFFECT TRANSISTORS",
+"page": 258
+},
+{
+"id": "4.8",
+"title": "AMPLIFIERS",
+"page": 262
+},
+{
+"id": "4.9",
+"title": "FEEDBACK AND OSCILLATORS",
+"page": 264
+},
+{
+"id": "4.10",
+"title": "OPERATIONAL AMPLIFIERS",
+"page": 268
+}
+]
+},
+{
+"unit": 5,
+"name": "Electronic Communications",
+"section": "A",
+"start": 277,
+"end": 313,
+"topics": [
+{
+"id": "5.1",
+"title": "COMMUNICATION SYSTEM MODEL",
+"page": 277
+},
+{
+"id": "5.2",
+"title": "ANALOG MODULATION",
+"page": 282
+},
+{
+"id": "5.3",
+"title": "DIGITAL TRANSMISSION",
+"page": 290
+},
+{
+"id": "5.4",
+"title": "ERROR DETECTION AND CORRECTION",
+"page": 300
+}
+]
+},
+{
+"unit": 6,
+"name": "Structured & OO Programming",
+"section": "B",
+"start": 315,
+"end": 372,
+"topics": [
+{
+"id": "6.2",
+"title": "DATA TYPES AND ABSTRACT DATA TYPES",
+"page": 323
+},
+{
+"id": "6.4",
+"title": "PROCEDURES AND FUNCTIONS",
+"page": 338
+},
+{
+"id": "6.5",
+"title": "CLASSES AND OBJECTS",
+"page": 345
+},
+{
+"id": "6.6",
+"title": "INHERITANCE, COMPOSITION AND POLYMORPHISM",
+"page": 350
+},
+{
+"id": "6.7",
+"title": "DESIGN PRINCIPLES, PATTERNS AND FRAMEWORKS",
+"page": 362
+}
+]
+},
+{
+"unit": 7,
+"name": "Data Structures",
+"section": "B",
+"start": 373,
+"end": 453,
+"topics": [
+{
+"id": "7.2",
+"title": "LISTS, LINKED LISTS AND STACKS",
+"page": 377
+},
+{
+"id": "7.3",
+"title": "QUEUES AND PRIORITY QUEUES",
+"page": 384
+},
+{
+"id": "7.4",
+"title": "TREES",
+"page": 389
+},
+{
+"id": "7.7",
+"title": "WORST-CASE AND EXPECTED TIME COMPLEXITY",
+"page": 410
+},
+{
+"id": "7.9",
+"title": "SEARCHING, MERGING AND SORTING",
+"page": 418
+},
+{
+"id": "7.10",
+"title": "ALGORITHM DESIGN TECHNIQUES",
+"page": 425
+},
+{
+"id": "7.11",
+"title": "GRAPHS AND DIGRAPHS",
+"page": 436
+},
+{
+"id": "7.12",
+"title": "SORTING IN DEPTH",
+"page": 446
+}
+]
+},
+{
+"unit": 8,
+"name": "Software Engineering",
+"section": "B",
+"start": 454,
+"end": 573,
+"topics": [
+{
+"id": "8.1",
+"title": "SOFTWARE AND THE SOFTWARE PROCESS",
+"page": 454
+},
+{
+"id": "8.2",
+"title": "LIFE-CYCLE MODELS",
+"page": 458
+},
+{
+"id": "8.3",
+"title": "SOFTWARE PROJECT MANAGEMENT",
+"page": 467
+},
+{
+"id": "8.4",
+"title": "SYSTEMS AND SYSTEM STAKEHOLDERS",
+"page": 483
+},
+{
+"id": "8.5",
+"title": "JOINT APPLICATION DEVELOPMENT (JAD)",
+"page": 487
+},
+{
+"id": "8.6",
+"title": "THE SYSTEM DESIGN ENVIRONMENT",
+"page": 491
+},
+{
+"id": "8.7",
+"title": "CONCEPT FORMATION AND FEASIBILITY",
+"page": 495
+},
+{
+"id": "8.8",
+"title": "REQUIREMENTS ANALYSIS",
+"page": 498
+},
+{
+"id": "8.9",
+"title": "DEVELOPMENT PROCESS: DESIGN METHODS",
+"page": 503
+},
+{
+"id": "8.10",
+"title": "DATA FLOW DIAGRAMS (DFDS)",
+"page": 506
+},
+{
+"id": "8.11",
+"title": "DESCRIBING A SYSTEM BY DFDS",
+"page": 510
+},
+{
+"id": "8.12",
+"title": "OBJECT MODELLING",
+"page": 516
+},
+{
+"id": "8.13",
+"title": "REPRESENTING RELATIONSHIPS BETWEEN CLASSES",
+"page": 519
+},
+{
+"id": "8.15",
+"title": "DOCUMENTATION: AUTOMATIC AND MANUAL SYSTEMS",
+"page": 530
+},
+{
+"id": "8.16",
+"title": "REQUIREMENTS ENGINEERING IN DEPTH",
+"page": 535
+},
+{
+"id": "8.17",
+"title": "SOFTWARE DESIGN",
+"page": 542
+},
+{
+"id": "8.18",
+"title": "IMPLEMENTATION",
+"page": 548
+},
+{
+"id": "8.19",
+"title": "SOFTWARE TESTING",
+"page": 551
+},
+{
+"id": "8.20",
+"title": "SOFTWARE MAINTENANCE",
+"page": 561
+},
+{
+"id": "8.21",
+"title": "SOFTWARE ENGINEERING ISSUES",
+"page": 565
+}
+]
+},
+{
+"unit": 9,
+"name": "DBMS",
+"section": "B",
+"start": 574,
+"end": 713,
+"topics": [
+{
+"id": "9.2",
+"title": "ENTITY\u2013RELATIONSHIP (E-R) DIAGRAMS",
+"page": 583
+},
+{
+"id": "9.3",
+"title": "RELATIONSHIP SETS",
+"page": 588
+},
+{
+"id": "9.4",
+"title": "SQL: STRUCTURED QUERY LANGUAGE",
+"page": 593
+},
+{
+"id": "9.5",
+"title": "DATABASE DESIGN",
+"page": 618
+},
+{
+"id": "9.6",
+"title": "NORMALISATION",
+"page": 625
+},
+{
+"id": "9.7",
+"title": "ARCHITECTURE OF DBMS",
+"page": 633
+},
+{
+"id": "9.8",
+"title": "BASIC CONCEPTS OF MAJOR RDBMS PRODUCTS",
+"page": 637
+},
+{
+"id": "9.11",
+"title": "INDEXING: TREE-BASED AND HASH-BASED",
+"page": 653
+},
+{
+"id": "9.12",
+"title": "QUERY PROCESSING AND OPTIMISATION",
+"page": 660
+},
+{
+"id": "9.13",
+"title": "TRANSACTION MANAGEMENT",
+"page": 666
+},
+{
+"id": "9.14",
+"title": "CONCURRENCY CONTROL",
+"page": 674
+},
+{
+"id": "9.15",
+"title": "CRASH RECOVERY",
+"page": 680
+},
+{
+"id": "9.16",
+"title": "DISTRIBUTED DATABASES",
+"page": 686
+},
+{
+"id": "9.18",
+"title": "DATA WAREHOUSING AND DATA MINING",
+"page": 696
+},
+{
+"id": "9.19",
+"title": "DATABASE SECURITY MANAGEMENT",
+"page": 706
+}
+]
+},
+{
+"unit": 10,
+"name": "Operating System",
+"section": "B",
+"start": 714,
+"end": 811,
+"topics": [
+{
+"id": "10.6",
+"title": "WINDOWS ARCHITECTURE AND LINUX ARCHITECTURE",
+"page": 748
+},
+{
+"id": "10.7",
+"title": "PROCESSES, THREADS, SMP AND MICROKERNELS",
+"page": 754
+},
+{
+"id": "10.9",
+"title": "DEADLOCK IN DEPTH",
+"page": 770
+},
+{
+"id": "10.10",
+"title": "CPU SCHEDULING IN DEPTH",
+"page": 775
+},
+{
+"id": "10.11",
+"title": "MEMORY MANAGEMENT IN DEPTH",
+"page": 784
+},
+{
+"id": "10.12",
+"title": "INPUT/OUTPUT AND FILE SYSTEMS IN DEPTH",
+"page": 791
+},
+{
+"id": "10.13",
+"title": "DISTRIBUTED SYSTEMS",
+"page": 797
+},
+{
+"id": "10.14",
+"title": "OPERATING SYSTEM SECURITY",
+"page": 804
+}
+]
+},
+{
+"unit": 11,
+"name": "Artificial Intelligence",
+"section": "C",
+"start": 813,
+"end": 869,
+"topics": [
+{
+"id": "11.1",
+"title": "INTRODUCTION TO ARTIFICIAL INTELLIGENCE",
+"page": 813
+},
+{
+"id": "11.2",
+"title": "PROBLEM SOLVING BY SEARCH",
+"page": 820
+},
+{
+"id": "11.3",
+"title": "GAME PLAYING",
+"page": 827
+},
+{
+"id": "11.4",
+"title": "NATURAL LANGUAGE PROCESSING",
+"page": 833
+},
+{
+"id": "11.5",
+"title": "MACHINE LEARNING",
+"page": 839
+},
+{
+"id": "11.7",
+"title": "PLANNING",
+"page": 855
+},
+{
+"id": "11.8",
+"title": "COMPUTER VISION AND ROBOTICS",
+"page": 860
+}
+]
+},
+{
+"unit": 12,
+"name": "Theory of Computation",
+"section": "C",
+"start": 870,
+"end": 925,
+"topics": [
+{
+"id": "12.1",
+"title": "LANGUAGES, GRAMMARS AND BNF",
+"page": 870
+},
+{
+"id": "12.2",
+"title": "FINITE AUTOMATA AND REGULAR EXPRESSIONS",
+"page": 875
+},
+{
+"id": "12.3",
+"title": "PROPERTIES OF REGULAR LANGUAGES",
+"page": 883
+},
+{
+"id": "12.4",
+"title": "THE PIGEONHOLE PRINCIPLE AND THE PUMPING LEMMA",
+"page": 887
+},
+{
+"id": "12.6",
+"title": "PROPERTIES OF CONTEXT-FREE LANGUAGES",
+"page": 898
+},
+{
+"id": "12.7",
+"title": "TURING MACHINES",
+"page": 903
+},
+{
+"id": "12.10",
+"title": "COMPLEXITY THEORY: P AND NP",
+"page": 917
+}
+]
+},
+{
+"unit": 13,
+"name": "Compiler Design",
+"section": "C",
+"start": 926,
+"end": 1013,
+"topics": [
+{
+"id": "13.1",
+"title": "INTRODUCTION TO COMPILING",
+"page": 926
+},
+{
+"id": "13.2",
+"title": "LEXICAL, SYNTAX AND SEMANTIC ANALYSIS",
+"page": 934
+},
+{
+"id": "13.3",
+"title": "RUN-TIME ENVIRONMENT",
+"page": 942
+},
+{
+"id": "13.5",
+"title": "COMPILER GENERATION TOOLS",
+"page": 954
+},
+{
+"id": "13.6",
+"title": "LEXICAL ANALYSIS IN DEPTH",
+"page": 961
+},
+{
+"id": "13.7",
+"title": "PARSING IN DEPTH: LR PARSERS",
+"page": 967
+},
+{
+"id": "13.8",
+"title": "SYNTAX-DIRECTED TRANSLATION",
+"page": 974
+},
+{
+"id": "13.9",
+"title": "TYPES AND TYPE CHECKING",
+"page": 980
+},
+{
+"id": "13.10",
+"title": "RUN-TIME STORAGE ADMINISTRATION",
+"page": 987
+},
+{
+"id": "13.11",
+"title": "INTERMEDIATE CODE GENERATION IN DEPTH",
+"page": 993
+},
+{
+"id": "13.12",
+"title": "DATA-FLOW ANALYSIS AND CODE OPTIMISATION",
+"page": 999
+}
+]
+},
+{
+"unit": 14,
+"name": "Computer Graphics",
+"section": "C",
+"start": 1014,
+"end": 1077,
+"topics": [
+{
+"id": "14.1",
+"title": "GRAPHICS CONCEPTS",
+"page": 1014
+},
+{
+"id": "14.2",
+"title": "INPUT DEVICES AND INTERACTION TECHNIQUES",
+"page": 1018
+},
+{
+"id": "14.3",
+"title": "BASIC RASTER ALGORITHMS FOR OUTPUT PRIMITIVES",
+"page": 1023
+},
+{
+"id": "14.4",
+"title": "SCAN CONVERSION AND AREA FILLING",
+"page": 1031
+},
+{
+"id": "14.5",
+"title": "GRAPHICS HARDWARE",
+"page": 1035
+},
+{
+"id": "14.6",
+"title": "TWO-DIMENSIONAL TRANSFORMATIONS AND VIEWING",
+"page": 1039
+},
+{
+"id": "14.7",
+"title": "THREE-DIMENSIONAL GEOMETRY AND VIEWING",
+"page": 1045
+},
+{
+"id": "14.8",
+"title": "HIERARCHICAL MODELLING",
+"page": 1050
+},
+{
+"id": "14.9",
+"title": "PROJECTIONS",
+"page": 1054
+},
+{
+"id": "14.10",
+"title": "HIDDEN-SURFACE (VISIBLE-SURFACE) REMOVAL",
+"page": 1060
+},
+{
+"id": "14.11",
+"title": "ILLUMINATION, SHADING AND RENDERING",
+"page": 1069
+}
+]
+},
+{
+"unit": 15,
+"name": "Emerging Technology & Electives",
+"section": "C",
+"start": 1078,
+"end": 1191,
+"topics": [
+{
+"id": "15.1",
+"title": "MODELLING AND SIMULATION",
+"page": 1078
+},
+{
+"id": "15.2",
+"title": "PARALLEL AND DISTRIBUTED COMPUTING",
+"page": 1085
+},
+{
+"id": "15.3",
+"title": "HIGH-SPEED NETWORKS",
+"page": 1091
+},
+{
+"id": "15.4",
+"title": "ARTIFICIAL NEURAL NETWORKS AND COMPUTER VISION",
+"page": 1095
+},
+{
+"id": "15.5",
+"title": "ADAPTIVE WEB TECHNOLOGY",
+"page": 1101
+},
+{
+"id": "15.6",
+"title": "SOFTWARE ARCHITECTURE",
+"page": 1107
+},
+{
+"id": "15.7",
+"title": "DISTRIBUTED OBJECT TECHNOLOGY: ORB, CORBA AND",
+"page": 1112
+},
+{
+"id": "15.8",
+"title": "SPEECH SIGNAL PROCESSING",
+"page": 1120
+},
+{
+"id": "15.9",
+"title": "CRYPTOGRAPHY AND NETWORK SECURITY",
+"page": 1127
+},
+{
+"id": "15.10",
+"title": "E-COMMERCE",
+"page": 1135
+},
+{
+"id": "15.11",
+"title": "SOFTWARE PROJECT MANAGEMENT",
+"page": 1148
+},
+{
+"id": "15.12",
+"title": "EMBEDDED SYSTEMS",
+"page": 1153
+},
+{
+"id": "15.13",
+"title": "DIGITAL IMAGE PROCESSING",
+"page": 1159
+},
+{
+"id": "15.14",
+"title": "MULTIMEDIA",
+"page": 1166
+},
+{
+"id": "15.15",
+"title": "EXPERT SYSTEMS",
+"page": 1172
+},
+{
+"id": "15.16",
+"title": "GIS, REMOTE SENSING AND GPS",
+"page": 1179
+}
+]
+}
+]

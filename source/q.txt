@@ -1,0 +1,133 @@
+2070|CE|7|Compare breadth-first and depth-first search in terms of space and time complexity.
+2070|CE|6|Explain polymorphism with a suitable example.
+2070|CE|4|Difference between transistor and transformer?
+2070|CE|1|Discuss error detection schemes in brief.
+2070|CE|14|Differentiate operating characteristics of a Raster Scan system and LCD display technologies.
+2070|CE|3|What are Karnaugh maps? How are they used to simplify Boolean expressions? Explain with an example.
+2070|CE|12|Define Deterministic Finite Automata. What is a transition graph?
+2070|CE|8|What do you mean by process maturity in software engineering? Explain with a practical example.
+2070|CE|3|Design a two-bit synchronous counter with logic diagram and explanation.
+2070|CE|2|What is Moore’s law? Briefly explain its relevancy in the current situation.
+2070|CE|14|Describe a few applications of computer graphics in the real world.
+2070|CE|11|Describe briefly Natural Language Processing techniques.
+2070|CE|13|What do you know about a lexical analyzer? Explain with an example.
+2070|CE|15|Define e-commerce and the different types of e-commerce used in Nepal.
+2070|CE|15|What is service oriented architecture? Why are these technologies suitable for government-scale software systems?
+2070|CE|15|Discuss the hosted model of software licensing with its benefits and limitations.
+2070|CE|1|Write short notes on computer firewall.
+2070|CE|9|Write short notes on DDL and DML in database concept.
+2070|CE|0|Write down the importance of a data center in the context of Nepal for effective e-Government implementation.
+2070|CE|0|Case: Personal Information System (PIS) for MOGA: top-level diagram with hardware/software specification, Level-1 DFD, Gantt chart, security measures for hardware, database, network, software.
+2073|NEA|3|Differentiate between a latch and a flip-flop. Draw the timing diagram of an edge-triggered D flip-flop. (1+4)
+2073|NEA|2|Distinguish between CISC and RISC. (5)
+2073|NEA|6|Explain multiple and multi-level inheritance with suitable examples. (5)
+2073|NEA|10|Why must the OS be more careful when accessing input to a system call when data is in memory instead of registers? Is putting security checks in the C library a good or bad idea? (5)
+2073|NEA|6|Define polymorphism. Explain the different types with examples. (1+4)
+2073|NEA|7|Perform a quick sort on 0, 15, 7, 27, 4, 5. Show your work and what happens with the pivot at each step. (5)
+2073|NEA|4|You must install an ICT Center at a school in Jumla. What kind of power supply do you prefer? Explain. (5)
+2073|NEA|0|Briefly explain any two methods of financial analysis. (5)
+2073|NEA|1|What is IP addressing? How is it classified? How is subnet addressing performed? (1+4+5=10)
+2073|NEA|2|What do you mean by memory mapping? Explain the different types of mapping function with example. (4+6=10)
+2073|NEA|0|In accordance with the NEA Act, explain: power of the authority, the corporate body, duties of NEA, Chairperson and Member-secretary of the Board. (10)
+2062|CO|7|What are traversal methods for binary trees? Briefly describe each.
+2062|CO|7|Draw a representation of G=(V,E), V={0,1,2,3}; E={(0,1),(0,2),(0,3),(2,3),(3,0)}. Describe a Eulerian tour with example.
+2062|CO|8|Explain the system life cycle versus system development methodologies and general principles underlying all methodologies.
+2062|CO|6|Difference between class and object? Explain with an example.
+2062|CO|6|What do you mean by applet? Write the four important phases in the life cycle of an applet.
+2062|CO|6|What is object oriented programming? Describe its features with example.
+2062|CO|0|Explain how you would help in cultivating techno-civilization in Nepal with an open source environment.
+2062|CO|0|What steps should be taken to reduce cyber crime? Explain with reference to the recently implemented IT policy in Nepal.
+2066|CO|7|Draw a graph and illustrate how depth-first search and breadth-first search differ.
+2066|CO|6|Write a C++ program to create a payroll system with functions for updating, displaying and deleting records.
+2066|CO|0|Illustrate with example how you proceed to fully automate the document flow system in a typical government office.
+2066|CO|9|What do you mean by normalization? Normalize any relational database using 3NF and write differences between BCNF and 3NF.
+2066|CO|0|Role of the controller (Digital Certifying Authority) in the Electronic Transaction Act of Nepal.
+2067|CO|1|Explain the routing principles and its algorithms.
+2067|CO|2|Differentiate between isolated I/O and memory mapped I/O.
+2067|CO|3|Draw truth tables for 2-input NAND and XOR gates.
+2067|CO|4|Derive the ideal voltage-following gain expression of a simple operational amplifier circuit.
+2067|CO|5|Can you use an FM modulator to produce a PM signal? If yes, briefly describe the principle.
+2067|CO|6|Write down the importance of encapsulation and inheritance in object oriented programming.
+2067|CO|7|Differentiate between stack and queue with example.
+2067|CO|8|What do you mean by risk management in software engineering? How can software risk be categorized?
+2067|CO|9|Compare 1NF, 2NF, 3NF and BCNF briefly.
+2067|CO|10|Explain the Round Robin scheduling policy with its merits and demerits.
+2067|CO|11|What are the two subfields used in Natural Language Processing?
+2067|CO|12|Explain the Turing machine and its applications.
+2067|CO|13|Explain the structure of a compiler.
+2067|CO|14|Why are bit-mapped editors not suitable for analytical applications? Justify.
+2067|CO|15|Define electronic commerce. Its scope, limitations and types.
+2067|CO|0|Is electronic voting possible in Nepal? Give full justifications so that the decision maker is convinced.
+2067|CO|0|Case: Kathmandu Municipality single-window payment counters for telephone, electricity and water bills: workflow diagram, function-point cost effort, E-R diagram, at least 4 daily reports.
+2074|NEA|3|Using Boolean algebra techniques, simplify X.Y + (Y+Z) + Y(Y+Z). (5)
+2074|NEA|2|List any six addressing modes. Explain any one with a suitable diagram. (3+2=5)
+2074|NEA|2|Write a program to print the digits 0,1,...,9 in Assembly language. (5)
+2074|NEA|6|Explain different types of inheritance used in OOP with suitable diagram. (5)
+2074|NEA|8|Explain CASE tools used in software engineering with suitable examples. (5)
+2074|NEA|1|Define internet; differentiate between internet, extranet and intranet. (5)
+2074|NEA|4|Explain the temperature and humidity requirements for proper operation of a computer system. (2.5+2.5=5)
+2074|NEA|0|Nepal Handloom: project costs NRs 4 crore, cash flows 1 crore for 5 years. Payback period? NPV at 0.3% per month? Accept or reject? (5)
+2074|NEA|7|Define hashing. How do collisions happen? Explain techniques to resolve collisions. (2+2+6=10)
+2074|NEA|10|Difference between job and process? Characteristics of a good process scheduler. Describe Round Robin scheduling. (2+4+4=10)
+2074|NEA|9|Explain the use of SQL in DBMS with any four practical ER diagrams useful for NEA Financial Management System. (4+1+5=10)
+2069|CE|1|What do you understand by protocol stack? Explain its different layers.
+2069|CE|2|Write short notes on DMA (Direct Memory Access) and computer buses.
+2069|CE|13|Differentiate between syntax analysis and semantic analysis during compiler design.
+2069|CE|9|Explain 3NF with a suitable example to design a good database.
+2069|CE|11|Draw the block diagram of a basic expert system and explain it briefly.
+2069|CE|6|What do you mean by inheritance? Explain inheritance with a simple program and explain all the steps.
+2069|CE|7|What is an AVL tree? How do you construct it? Explain with a suitable example.
+2069|CE|8|Approaches for gathering user requirements in system analysis? Tests performed during feasibility analysis; discuss two important tests.
+2069|CE|9|Explain the Distributed Database System with example.
+2069|CE|10|What do you mean by virtual memory? Explain.
+2069|CE|14|What is a 2D translation in computer graphics? Derive its coefficient matrix.
+2069|CE|12|What do you mean by context free grammar (CFG)? Explain its example and applications.
+2069|CE|11|What do you mean by artificial neural networks (ANN)? Explain the basic ANN with required equation.
+2069|CE|13|What are the steps in the design of a compiler? Draw the block diagram and explain all steps briefly.
+2069|CE|11|What are the two subfields used in Natural Language Processing?
+2069|CE|0|Technical writing: short essay on types of threat in cyber-security, how to analyze the risks and how to address them.
+2069|CE|0|Case study: Mobile and fixed wireless communication technology in Nepal.
+2071|CE|1|What is TCP/IP? Explain with a suitable diagram. Differentiate between TCP and UDP.
+2071|CE|2|Draw the block diagram of a basic microprocessor and explain all blocks briefly.
+2071|CE|5|What is Frequency Modulation (FM)? Discuss communication technologies in terms of guided and non-guided medium.
+2071|CE|2|What is an interrupt? Why is it required? List different DMA transfer techniques.
+2071|CE|1|“Redundancy decreases the speed of communication but is required for error detection and correction.” Explain with example.
+2071|CE|7|Compare breadth-first and depth-first search in space and time complexity. Write an algorithm for Bubble Sort.
+2071|CE|4|What is a Bipolar Junction Transistor (BJT)? Discuss the operation of an n-p-n transistor.
+2071|CE|8|How can modularity help create better software systems, improve reuse and manage change?
+2071|CE|10|Why are printer output files spooled to disk? Discuss Round Robin scheduling with one advantage and disadvantage.
+2071|CE|14|Explain Computer Animation briefly.
+2071|CE|7|Briefly explain the Pigeonhole Principle with one example.
+2071|CE|13|In compiler design, what do you understand by Top-Down and Bottom-Up parsing?
+2071|CE|11|What are the problems of Artificial Intelligence?
+2071|CE|12|What do you know about Complexity Theory?
+2071|CE|4|State Kirchhoff’s current law and list three properties of an OP-AMP.
+2071|CE|0|The development of Nepal’s IT Policy; what should be added or not needed in IT Policy 2067.
+2071|CE|8|PSC information system: apply software engineering tools from SDLC; explain all basic software development models.
+2072|CE|1|Differentiate between Network layer and Transport layer. (5)
+2072|CE|2|Explain associative mapping and set associative mapping. (5)
+2072|CE|3|X=1010100, Y=10000011: perform x−y and y−x using 1’s complement. (4)
+2072|CE|4|Differentiate between large signal and small signal amplifier. (5)
+2072|CE|5|Explain the performance evaluation of analog and digital communication systems. (5)
+2072|CE|6|Explain data abstraction, inheritance, polymorphism and objects in OOP with an example. (5)
+2072|CE|7|Explain why linear data structure is necessary. Give suitable example. (5)
+2072|CE|8|Important parameters while designing software for a particular use? (6)
+2072|CE|9|Differentiate between hash based indexing and tree based indexing. (5)
+2072|CE|10|Explain Round Robin scheduling. (5)
+2072|CE|11|Explain automated reasoning in artificial intelligence. (3)
+2072|CE|13|Major differences between Top-down parsing and Bottom-up parsing? (4)
+2072|CE|14|Compare Gouraud rendering with Phong shading. (3)
+2072|CE|13|Why is optimization an important aspect of compiler design? (4)
+2072|CE|15|Key steps in a simulation study? (5)
+2072|CE|0|“Nepal can develop with proper application of ICT”, justify. (10)
+2072|CE|0|Case: PSC exam management system: requirement analysis (6), ER diagram (10), limitations and non-technical requirements (4).
+SAMPLE|PSC|15|Explain the principles of public key infrastructure (PKI). (4)
+SAMPLE|PSC|14|Illustrate two methods to reduce the aliasing effect in computer graphics. (3)
+SAMPLE|PSC|11|Prove that if a heuristic is consistent, it must be admissible. (3)
+SAMPLE|PSC|6|What does it mean by strongly typed language? (4)
+SAMPLE|PSC|7|If G is a directed graph with a cycle, explain the process to find a topological ordering of its vertices. (4)
+SAMPLE|PSC|12|Construct an NFA with three states that accepts the language {ab, abc}*. (2)
+SAMPLE|PSC|8|Explain the “synchronize and stabilize” software life cycle and its difference with the traditional waterfall model. (6)
+SAMPLE|PSC|10|Explain the banker’s algorithm in context to deadlock. (4)
+SAMPLE|PSC|0|Technical writing (10): how the Electronic Transaction Ordinance 2061 affects the software development scenario in Nepal.
+SAMPLE|PSC|0|Case study (20): computerized ticketing counter at Gongabu bus terminal for a Kathmandu transport company (AC, non-AC and goods transport); cost/effort with function points and COCOMO (6), context and Level-1 DFD or use-case (7), database schema with normalization (7).

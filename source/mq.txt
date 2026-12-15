@@ -1,0 +1,90 @@
+1|Which OSI layer is responsible for routing packets between networks?|Data link|Network|Transport|Session|1|The network layer uses logical (IP) addresses to route packets across networks.
+1|How many bits are in an IPv4 address?|16|32|48|128|1|IPv4 addresses are 32 bits; IPv6 addresses are 128 bits.
+1|Which protocol is connectionless and does not guarantee delivery?|TCP|UDP|HTTP|FTP|1|UDP sends datagrams without a handshake or acknowledgement.
+1|A /26 subnet mask gives how many usable host addresses per subnet?|62|64|30|126|0|2^6 = 64 addresses, minus the network and broadcast addresses, gives 62.
+1|Which device mainly forwards frames using MAC addresses?|Hub|Repeater|Switch|Modem|2|A switch learns MAC addresses and forwards frames only to the correct port.
+1|CRC is mainly used for...|Error correction|Error detection|Encryption|Routing|1|CRC detects errors; it does not correct them.
+2|In which addressing mode is the operand contained in the instruction itself?|Direct|Indirect|Immediate|Register|2|Immediate mode embeds the constant operand in the instruction.
+2|Which cache mapping lets a block go into any cache line?|Direct|Fully associative|Set associative with 1 way|Indexed|1|Fully associative mapping allows any line; direct mapping allows exactly one.
+2|The 8085 microprocessor has an address bus of...|8 bits|16 bits|20 bits|32 bits|1|The 8085 has a 16-bit address bus, so it addresses 64 KB.
+2|Which feature typically distinguishes RISC from CISC?|Many complex instruction formats|Simple fixed-length instructions|Heavy microcoding|Very few registers|1|RISC uses simple, fixed-length instructions and a load/store design.
+2|DMA is used to...|Move data between I/O and memory without the CPU handling each byte|Increase clock speed|Translate addresses|Decode instructions|0|A DMA controller moves blocks directly, freeing the CPU.
+2|The program counter holds...|The result of the last operation|The address of the next instruction|The current instruction|The stack top|1|The PC holds the address of the next instruction to fetch.
+3|Which gates are universal gates?|AND and OR|NAND and NOR|XOR and XNOR|NOT only|1|Any Boolean function can be built from NAND alone or NOR alone.
+3|The 1’s complement of 1010100 is...|0101011|0101100|1010101|0101010|0|Invert every bit: 1010100 becomes 0101011.
+3|X.Y + X.Y’ simplifies to...|X|Y|X+Y|0|0|XY + XY’ = X(Y + Y’) = X.
+3|Which flip-flop avoids the invalid state of the SR flip-flop by using feedback?|D|JK|T|Latch|1|In a JK flip-flop, J=K=1 toggles the output instead of being invalid.
+3|A 4-bit binary counter has how many states?|4|8|16|32|2|2^4 = 16 states, counting 0 to 15.
+3|A full adder has how many inputs?|2|3|4|1|1|It adds A, B and the carry-in.
+4|Kirchhoff’s current law states that...|The sum of voltages in a loop is zero|Currents entering a node equal currents leaving it|V = IR|Power is conserved only in AC|1|KCL: the algebraic sum of currents at a node is zero.
+4|The gain of an ideal op-amp voltage follower is...|0|1|Infinity|−1|1|Output equals input, with very high input impedance.
+4|In an n-p-n transistor in the active region, the base-emitter junction is...|Reverse biased|Forward biased|Open|Shorted|1|Active region: base-emitter forward biased, base-collector reverse biased.
+4|A zener diode is normally used in...|Forward bias|Reverse breakdown|Cut-off|Saturation|1|Zener regulation relies on reverse breakdown.
+4|The unit of inductance is...|Farad|Henry|Weber|Ohm|1|The henry (H).
+4|An ideal op-amp has input impedance of...|Zero|Infinite|Equal to output impedance|1 kΩ|1|Ideal op-amp: infinite input impedance, zero output impedance.
+5|In amplitude modulation the carrier’s ____ varies with the message.|Frequency|Phase|Amplitude|Wavelength|2|AM varies amplitude, FM frequency and PM phase.
+5|The bandwidth of a double-sideband AM signal with message bandwidth fm is...|fm|2fm|4fm|fm/2|1|DSB AM needs twice the message bandwidth.
+5|Which is a guided transmission medium?|Microwave|Satellite|Optical fibre|Radio|2|Fibre is guided; the others are wireless.
+5|The Nyquist theorem requires sampling at least at...|fm|2 × the highest frequency|fm/2|4fm|1|fs ≥ 2·fmax.
+5|Noise that depends on temperature and bandwidth is called...|Shot noise|Thermal noise|Impulse noise|Crosstalk|1|Thermal (Johnson) noise = kTB.
+5|Which modulation is least affected by amplitude noise?|AM|FM|DSB-SC|ASK|1|FM carries information in frequency, so amplitude noise can be limited.
+6|Which OOP feature lets a derived class reuse a base class?|Encapsulation|Inheritance|Polymorphism|Abstraction|1|Inheritance.
+6|Function overloading is an example of...|Run-time polymorphism|Compile-time polymorphism|Inheritance|Encapsulation|1|Overloads are resolved at compile time.
+6|In C++, a virtual function enables...|Static binding|Dynamic binding|Operator overloading|Memory allocation|1|Virtual functions are bound at run time through the vtable.
+6|Which access specifier hides members from outside the class?|public|private|protected|extern|1|private members are accessible only inside the class (and friends).
+6|In C, what is 5/2 when both operands are int?|2.5|2|3|Error|1|Integer division truncates to 2.
+6|A class with at least one pure virtual function is...|Final|Abstract|Static|Template|1|It cannot be instantiated, so it is abstract.
+7|Which data structure follows LIFO?|Queue|Stack|Heap|Graph|1|A stack.
+7|The worst-case time complexity of quick sort is...|O(n log n)|O(n²)|O(n)|O(log n)|1|Consistently bad pivots give O(n²).
+7|The balance factor of every node in an AVL tree is...|Any integer|−1, 0 or +1|Only 0|Only +1|1|AVL trees keep subtree heights within 1.
+7|Which traversal of a binary search tree gives sorted order?|Preorder|Inorder|Postorder|Level order|1|Inorder visits left, root, right.
+7|Breadth-first search uses which structure?|Stack|Queue|Heap|Tree|1|BFS uses a queue; DFS uses a stack or recursion.
+7|Chaining and open addressing are methods of...|Sorting|Collision resolution in hashing|Tree balancing|Graph search|1|They resolve hash collisions.
+8|Which life-cycle model is risk-driven and iterative?|Waterfall|Spiral|Big-bang|Code-and-fix|1|The spiral model adds risk analysis to each iteration.
+8|COCOMO is used for...|Testing|Cost and effort estimation|Design|Coding|1|The Constructive Cost Model estimates effort and cost.
+8|Which diagram shows data moving between processes, stores and entities?|ER diagram|DFD|Gantt chart|State chart|1|A data-flow diagram.
+8|Black-box testing is based on...|Internal code structure|Specified requirements|Control flow graphs|Data flow analysis|1|Tests are derived from specifications without viewing the code.
+8|A Gantt chart is used for...|Data modelling|Project scheduling|Risk matrices|Class design|1|It shows tasks against time.
+8|Function points measure...|Lines of code|Functional size of software|Number of defects|Team size|1|Function points measure the functionality delivered.
+9|A relation is in 3NF if it is in 2NF and has no...|Partial dependency|Transitive dependency|Multivalued dependency|Join dependency|1|3NF removes transitive dependencies on non-key attributes.
+9|Which SQL statement is DDL?|SELECT|CREATE|UPDATE|INSERT|1|CREATE, ALTER and DROP are DDL.
+9|A foreign key...|Uniquely identifies rows in its own table|References a key of another table|Can never be null|Is the same as an index|1|It enforces referential integrity.
+9|In ACID, the letter “I” stands for...|Integrity|Isolation|Inheritance|Indexing|1|Atomicity, Consistency, Isolation, Durability.
+9|Which relational algebra operator chooses rows?|Projection|Selection|Join|Union|1|Selection (σ) picks rows; projection (π) picks columns.
+9|A weak entity set...|Has no attributes|Has no primary key of its own|Has no relationships|Is always 1:1|1|It depends on an owner entity and has only a partial key.
+10|Round Robin scheduling is based on...|Priority|A time quantum|Shortest job|Longest job|1|Each process receives a fixed time slice in turn.
+10|Which is NOT a necessary condition for deadlock?|Mutual exclusion|Hold and wait|No preemption|Preemption|3|Deadlock needs mutual exclusion, hold and wait, no preemption and circular wait.
+10|Virtual memory is implemented using...|Paging or segmentation with demand loading|Cache only|Registers|Spooling|0|Pages are brought in from disk on demand.
+10|The banker’s algorithm is used for...|CPU scheduling|Deadlock avoidance|Paging|File allocation|1|It grants requests only if the system stays in a safe state.
+10|Thrashing occurs when...|The CPU is idle|The system spends more time paging than executing|The disk is full|The cache is cold|1|Too many page faults.
+10|Spooling is mainly used to...|Protect memory|Overlap I/O with computation, e.g. printing|Schedule the CPU|Prevent deadlock|1|Output is queued on disk and printed independently of the program.
+11|A heuristic is admissible if it...|Never overestimates the true cost|Always overestimates|Equals the cost|Is zero|0|Admissible means h(n) ≤ true cost.
+11|A* search uses the evaluation function...|f = g|f = h|f = g + h|f = g − h|2|g is cost so far; h is the estimate to the goal.
+11|Which is a subfield of natural language processing?|Natural language understanding|Computer vision|Robotics|Databases|0|Natural language understanding and generation are the two main subfields.
+11|The basic unit of an artificial neural network is...|A neuron (perceptron)|A register|A pixel|A list|0|A neuron computes a weighted sum and applies an activation function.
+11|The Turing test evaluates...|Speed|Whether a machine can show human-like intelligence|Memory size|Search accuracy|1|A judge tries to tell the machine from a human.
+11|Which search is complete and finds the shallowest goal?|DFS|BFS|Hill climbing|Greedy|1|BFS expands level by level.
+12|Finite automata recognise which class of languages?|Context-free|Regular|Recursively enumerable|Context-sensitive|1|Regular languages.
+12|Which machine is needed for context-free languages?|DFA|Pushdown automaton|Mealy machine|Counter only|1|A pushdown automaton.
+12|A DFA has how many transitions per state per input symbol?|Zero or more|Exactly one|At most two|Any number|1|Deterministic means exactly one.
+12|Which Chomsky type is the regular grammar?|Type 0|Type 1|Type 2|Type 3|3|Type 3.
+12|The language {aⁿbⁿ, n ≥ 1} is...|Regular|Context-free but not regular|Not context-free|Finite|1|It needs counting, so a pushdown automaton is required.
+12|The halting problem is...|Decidable|Undecidable|Regular|In P|1|No general algorithm decides it.
+13|The first phase of a compiler is...|Syntax analysis|Lexical analysis|Code generation|Optimization|1|Lexical analysis (scanning).
+13|A parser that builds the parse tree from the root downward is...|Bottom-up|Top-down|Shift-reduce|LR|1|Top-down parsers include recursive descent and LL.
+13|Which is a bottom-up parser?|LL(1)|LR(1)|Recursive descent|Predictive|1|LR parsers are bottom-up.
+13|The symbol table is used by...|Only code generation|Several compiler phases|Only the lexer|The linker only|1|It stores names, types and scopes.
+13|Type checking is done in...|Lexical analysis|Semantic analysis|Linking|Preprocessing|1|Semantic analysis.
+13|Which is an intermediate code form?|Three-address code|Machine code|Source code|Hex dump|0|Three-address code is a common intermediate form.
+14|Translating the point (x, y) by (tx, ty) gives...|(x·tx, y·ty)|(x+tx, y+ty)|(x−tx, y−ty)|(y+tx, x+ty)|1|Translation adds the offsets.
+14|Which shading model interpolates normals across a polygon?|Flat|Gouraud|Phong|Lambert|2|Phong interpolates normals; Gouraud interpolates colours.
+14|Aliasing in raster graphics is caused by...|Too much memory|Sampling a continuous image at finite resolution|Colour depth|Lighting|1|It appears as jagged edges and is reduced by anti-aliasing.
+14|Bresenham’s algorithm is for...|Line drawing with integer arithmetic|Shading|Text clipping|Animation|0|Efficient line rasterisation.
+14|Homogeneous coordinates let translation be written as...|Addition only|Matrix multiplication|Division|Rotation|1|A 3×3 matrix in 2D.
+14|A raster-scan display stores the image in the...|Display list|Frame buffer|Plotter|Vector memory|1|The frame buffer.
+15|PKI relies on...|Symmetric keys only|Public/private key pairs with certificates|No keys|Passwords only|1|Asymmetric keys with certificate authorities.
+15|Which cloud model provides virtual machines and storage?|SaaS|IaaS|PaaS|DaaS|1|Infrastructure as a Service.
+15|IoT devices mainly...|Work in isolation|Sense or act and communicate over networks|Only compute|Only store data|1|They sense and actuate, and exchange data over networks.
+15|Blockchain integrity relies on...|Hash-linked blocks|A single administrator|Data compression|Backups|0|Each block stores the hash of the previous block.
+15|In simulation, validation checks that...|The code compiles|The model represents the real system accurately|The program is fast|The UI is clear|1|Verification checks the build; validation checks fidelity.
+15|Services in SOA communicate through...|Well-defined interfaces and messages|Shared memory|Direct database access|Assembly code|0|Loose coupling through interfaces.
